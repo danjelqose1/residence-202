@@ -7,8 +7,8 @@
 <title>Residence 202 · Durrës</title>
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="views/living.jpg" as="image" crossorigin>
-<link rel="stylesheet" href="style.css?v=motion1">
+<link rel="preload" href="views/living.jpg?v=survey2" as="image" crossorigin>
+<link rel="stylesheet" href="style.css?v=survey2">
 </head>
 <body>
 <main id="tour">
@@ -33,6 +33,7 @@
 <button id="day" data-tip="Golden hour" aria-pressed="true"><i data-icon="sun"></i></button>
 <button id="night" data-tip="Blue hour" aria-pressed="false"><i data-icon="moon"></i></button>
 </div>
+<button id="ar" class="glass" hidden aria-label="AR walk"><i data-icon="camera"></i>AR</button>
 <button id="align" class="glass" hidden aria-label="Align facing the terrace"><i data-icon="align"></i>Align</button>
 <button id="noa" class="circle glass" hidden data-tip="Walk with Noa" aria-pressed="false"><i data-icon="avatar"></i></button>
 <button id="pins" class="circle glass" data-tip="Hide hotspots" aria-pressed="true"><i data-icon="pins"></i></button>
@@ -50,9 +51,13 @@
 <div id="toast" class="glass" role="status"></div>
 <div id="loading" aria-live="polite"><span></span><b>Opening residence</b></div>
 <div id="veil" hidden></div>
+<div id="arHud">
+<div id="arRow"><span id="arStatus" class="glass" role="status"></span><button class="glass" id="arEnd">End AR</button></div>
+<div id="arBottom"><button id="arReveal" class="glass" aria-pressed="false"><i data-icon="camera"></i>Camera</button><button id="arAlign" class="glass"><i data-icon="align"></i>Align</button></div>
+</div>
 <dialog id="sheet" aria-labelledby="label"></dialog>
 <noscript>Enable JavaScript to walk through the residence.</noscript>
 </main>
-<script src="residence.js?v=motion1" defer></script>
+<script src="residence.js?v=survey2" defer></script>
 </body>
 </html>

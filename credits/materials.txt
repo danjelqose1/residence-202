@@ -1,6 +1,6 @@
 APARTMENT 202 | MATERIAL AND SCENERY CREDITS
 
-Reuses calibrated material maps and the illustrative coastal backdrop from the previous Ilir project. The AP202 geometry is newly modeled from its approved R04 plan.
+Reuses calibrated material maps and the illustrative coastal backdrop from the previous Ilir project. The apartment geometry was revised from the survey, furniture and lighting sheets provided for Residence 202.
 
 BLENDERKIT MATERIAL SOURCES
 
