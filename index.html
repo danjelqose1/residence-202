@@ -8,7 +8,7 @@
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="views/living.jpg" as="image" crossorigin>
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=motion1">
 </head>
 <body>
 <main id="tour">
@@ -20,6 +20,7 @@
 <nav class="modes glass" aria-label="Explore the residence">
 <button id="pano" aria-pressed="true"><i data-icon="panorama"></i>360° Tour</button>
 <button id="walk" aria-pressed="false"><i data-icon="walk"></i>Free walk</button>
+<button id="motion" aria-pressed="false" hidden><i data-icon="motion"></i>Motion</button>
 </nav>
 <div class="actions">
 <button id="audio" class="circle glass" data-tip="Sea sounds" aria-pressed="false"><i data-icon="mute"></i></button>
@@ -32,6 +33,7 @@
 <button id="day" data-tip="Golden hour" aria-pressed="true"><i data-icon="sun"></i></button>
 <button id="night" data-tip="Blue hour" aria-pressed="false"><i data-icon="moon"></i></button>
 </div>
+<button id="align" class="glass" hidden aria-label="Align facing the terrace"><i data-icon="align"></i>Align</button>
 <button id="noa" class="circle glass" hidden data-tip="Walk with Noa" aria-pressed="false"><i data-icon="avatar"></i></button>
 <button id="pins" class="circle glass" data-tip="Hide hotspots" aria-pressed="true"><i data-icon="pins"></i></button>
 </div>
@@ -51,6 +53,6 @@
 <dialog id="sheet" aria-labelledby="label"></dialog>
 <noscript>Enable JavaScript to walk through the residence.</noscript>
 </main>
-<script src="residence.js" defer></script>
+<script src="residence.js?v=motion1" defer></script>
 </body>
 </html>

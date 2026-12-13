@@ -183,3 +183,54 @@ h1{font-size:3.1vw;margin-top:7px}#place{min-width:19vw}#toast{bottom:77px}
  .actions{gap:4px}.actions .circle{width:30px;height:30px}
  #plan{padding:0 9px;gap:6px}
 }
+#motion{border:1px solid #fff4;background:#241a1444}
+#motion[aria-pressed=true]{color:#332516;background:#ffda9e;border-color:#ffe5b8}
+#align{flex-direction:column;font-size:10px;font-weight:650;gap:4px;width:43px;height:58px;background:#241a14a6}
+#align svg{width:19px;height:19px}
+.phone .guide{display:flex;align-items:center;gap:14px;padding:15px;background:#eee6da;border-radius:15px;line-height:1.5;font-size:14px}
+.phone .guide svg{flex:none;width:34px;height:34px;stroke-width:1.3;color:#946239}
+.phone .fine{font-size:12px;text-align:center;margin:10px 0 0}
+.phone b{font-weight:700;color:#3f3324}
+.mapbody>svg.placeable{cursor:crosshair;touch-action:manipulation}
+#mapNote.error{color:#92421c}
+@media(max-width:400px){.modes button{padding:0 11px;gap:5px}}
+@media(max-width:360px){.modes button{padding:0 8px;font-size:11px}.modes button svg{width:16px}}
+@media(orientation:landscape) and (max-height:570px){
+ .modes button{padding:0 10px;gap:5px}
+ #tools{gap:7px}
+ #tools .circle,.times button{height:33px;width:33px}
+ #align{height:49px;width:38px;gap:2px}
+ #tools:has(#align:not([hidden])) #noa{display:none}
+}
+@media(orientation:landscape) and (max-width:749px) and (max-height:570px){
+ .wordmark div{display:none}
+ .modes{left:43%}
+ .modes button{padding:0 8px}
+}
+@media(orientation:landscape) and (max-width:540px) and (max-height:570px){
+ .modes button svg{display:none}
+}
+@media(max-width:560px) and (orientation:portrait){
+ dialog.placement{padding:20px}
+ .placement h2{margin-bottom:10px;font-size:31px}
+ .placement .mapbody{display:contents}
+ .placement .mapbody>svg{display:block;margin:auto;width:100%;height:clamp(230px,90dvh - 322px,495px)}
+ .placement .maplist{grid-template-columns:1fr 1fr;gap:1px 10px;margin-top:6px}
+ .placement .maplist button{padding:8px 6px}
+ .placement #mapNote{margin-bottom:0;font-size:12px;line-height:1.5}
+}
+@media(max-height:500px) and (orientation:landscape){
+ dialog.placement{padding:16px 25px;width:min(540px,94vw)}
+ .placement .mapbody{gap:10px}
+ .placement .mapbody>svg{height:76dvh;width:46%}
+ .placement .maplist{grid-template-columns:1fr 1fr;gap:4px}
+ .placement .maplist button{font-size:11px;gap:3px;padding:9px 4px}
+ .placement .maplist button svg,.placement h2,.placement .eyebrow{display:none}
+ .placement #mapNote{position:absolute;left:49%;right:18px;bottom:8px;font-size:11px;line-height:1.3}
+}
+@media(orientation:landscape) and (max-height:570px){
+ :root{--edge:max(20px,env(safe-area-inset-left),env(safe-area-inset-right))}
+ #tools{right:var(--edge)}
+ footer{bottom:max(12px,env(safe-area-inset-bottom))}
+ #joystick{left:var(--edge)}
+}
